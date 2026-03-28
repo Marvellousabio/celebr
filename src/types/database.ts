@@ -1,0 +1,42 @@
+export type ProjectRow = {
+  id: string;
+  user_id: string;
+  title: string;
+  occasion_type: string;
+  honoree_name: string;
+  honoree_dob: string | null;
+  user_answers: Record<string, unknown>;
+  ai_script: Record<string, unknown>;
+  theme_id: string;
+  music_track_id: string | null;
+  voiceover_language: string;
+  voiceover_style: string;
+  status: string;
+  published_at: string | null;
+  public_slug: string | null;
+  allow_contributors: boolean;
+  contributor_token: string | null;
+  view_count: number;
+  is_tv_optimised: boolean;
+  final_video_url: string | null;
+  final_video_vertical_url: string | null;
+  created_at: string;
+  updated_at: string;
+};
+
+export type SceneRow = {
+  id: string;
+  project_id: string;
+  scene_index: number;
+  scene_type: string;
+  duration_seconds: number;
+  ai_copy: string | null;
+  voiceover_text: string | null;
+  voiceover_audio_url: string | null;
+  background_image_url: string | null;
+  media_items: unknown;
+  animation_preset: string;
+  text_animation: string;
+  ai_generated_image_url: string | null;
+  created_at: string;
+};
